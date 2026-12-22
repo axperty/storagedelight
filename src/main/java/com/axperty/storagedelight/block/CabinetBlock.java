@@ -1,7 +1,6 @@
 package com.axperty.storagedelight.block;
 
 import com.axperty.storagedelight.block.entity.CabinetBlockEntity;
-import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
@@ -32,13 +31,8 @@ import javax.annotation.Nullable;
 @SuppressWarnings("deprecation")
 public class CabinetBlock extends BaseEntityBlock
 {
-    public static final MapCodec<CabinetBlock> CODEC = simpleCodec(CabinetBlock::new);
     public static final EnumProperty<Direction> FACING = BlockStateProperties.HORIZONTAL_FACING;
     public static final BooleanProperty OPEN = BlockStateProperties.OPEN;
-
-    public MapCodec<CabinetBlock> codec() {
-        return CODEC;
-    }
 
     public CabinetBlock(Properties properties) {
         super(properties);

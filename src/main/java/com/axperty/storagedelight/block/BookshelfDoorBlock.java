@@ -1,7 +1,6 @@
 package com.axperty.storagedelight.block;
 
 import com.axperty.storagedelight.block.entity.BookshelfDoorBlockEntity;
-import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
@@ -30,13 +29,8 @@ import javax.annotation.Nullable;
 @SuppressWarnings("deprecation")
 public class BookshelfDoorBlock extends BaseEntityBlock
 {
-    public static final MapCodec<BookshelfDoorBlock> CODEC = simpleCodec(BookshelfDoorBlock::new);
     public static final EnumProperty<Direction> FACING = BlockStateProperties.HORIZONTAL_FACING;
     public static final BooleanProperty OPEN = BlockStateProperties.OPEN;
-
-    public MapCodec<BookshelfDoorBlock> codec() {
-        return CODEC;
-    }
 
     public BookshelfDoorBlock(BlockBehaviour.Properties properties) {
         super(properties);

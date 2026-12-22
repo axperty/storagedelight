@@ -1,7 +1,6 @@
 package com.axperty.storagedelight.block;
 
 import com.axperty.storagedelight.block.entity.DrawerBlockEntity;
-import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
@@ -30,13 +29,8 @@ import javax.annotation.Nullable;
 @SuppressWarnings("deprecation")
 public class DrawerBlock extends BaseEntityBlock
 {
-    public static final MapCodec<DrawerBlock> CODEC = simpleCodec(DrawerBlock::new);
     public static final EnumProperty<Direction> FACING = BlockStateProperties.HORIZONTAL_FACING;
     public static final BooleanProperty OPEN = BlockStateProperties.OPEN;
-
-    public MapCodec<DrawerBlock> codec() {
-        return CODEC;
-    }
 
     public DrawerBlock(BlockBehaviour.Properties properties) {
         super(properties);

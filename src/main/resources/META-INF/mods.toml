@@ -1,10 +1,10 @@
 modLoader="javafml"
-loaderVersion="[62,)"
+loaderVersion="[66,)"
 license="MIT License"
 
 [[mods]]
 modId="storagedelight"
-version="26.07.01-26.2-forge"
+version="26.12.22-26.3-forge"
 displayName="Storage Delight"
 authors="Axperty"
 description='''A mod that adds more storage options to the game.'''
@@ -13,13 +13,13 @@ logoFile="assets/storagedelight/logo.png"
 [[dependencies.storagedelight]]
 modId="forge"
 mandatory=true
-versionRange="[65,)"
+versionRange="[66,)"
 ordering="NONE"
 side="BOTH"
 
 [[dependencies.storagedelight]]
 modId="minecraft"
 mandatory=true
-versionRange="[26.2,26.3,)"
+versionRange="[26.3,)"
 ordering="NONE"
 side="BOTH"

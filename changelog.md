@@ -4,22 +4,11 @@
 
 ### ✨ What's New:
 
-- Added Cabinets with Polished Blackstone Countertops for all wood types.
-- Added Cabinets with Polished Diorite Countertops for all wood types.
-- Added Cabinets with Stone Bricks Countertops for all wood types.
-- Added support for Minecraft 26.2.
-
-<img width="300" alt="file" src="https://github.com/user-attachments/assets/843659de-aa3b-449d-8365-cab67108fe29" />
+- Added support for Minecraft 26.3.
 
 ### 🌐 Translations:
 
-- Updated translations for Chinese (thanks, [micrcraft](https://github.com/micrcraft/)!)
-- Updated translations for Portuguese from Brazil (thanks, [PrincessStellar](https://github.com/PrincessStellar/)!)
-
-### 🛠️ Bug Fixes:
-
-- Fixed a bug where certain storage blocks weren't suitable for use as fuel in the furnace.
-- Fixed console errors with certain languages (thanks, [Josh](https://github.com/alpinesox)!)
+- Updated translations for Russian (thanks, [Karbin](https://github.com/mpustovoi)!)
 
 ***
 

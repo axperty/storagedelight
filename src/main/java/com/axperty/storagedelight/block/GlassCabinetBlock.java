@@ -3,7 +3,6 @@ package com.axperty.storagedelight.block;
 import com.axperty.storagedelight.block.entity.DrawerDoorBlockEntity;
 import com.axperty.storagedelight.block.entity.GlassCabinetBlockEntity;
 import com.axperty.storagedelight.registry.EntityTypesRegistry;
-import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.server.level.ServerLevel;
@@ -33,13 +32,8 @@ import javax.annotation.Nullable;
 @SuppressWarnings("deprecation")
 public class GlassCabinetBlock extends BaseEntityBlock
 {
-    public static final MapCodec<GlassCabinetBlock> CODEC = simpleCodec(GlassCabinetBlock::new);
     public static final EnumProperty<Direction> FACING = BlockStateProperties.HORIZONTAL_FACING;
     public static final BooleanProperty OPEN = BlockStateProperties.OPEN;
-
-    public MapCodec<GlassCabinetBlock> codec() {
-        return CODEC;
-    }
 
     public GlassCabinetBlock(BlockBehaviour.Properties properties) {
         super(properties);

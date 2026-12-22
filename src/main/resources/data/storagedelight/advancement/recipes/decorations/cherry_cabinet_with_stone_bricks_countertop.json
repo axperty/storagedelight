@@ -13,7 +13,9 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "storagedelight:cherry_cabinet_with_stone_bricks_countertop"
+        "recipes": [
+          "storagedelight:cherry_cabinet_with_stone_bricks_countertop"
+        ]
       },
       "trigger": "minecraft:recipe_unlocked"
     }
