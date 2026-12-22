@@ -62,7 +62,8 @@ configurations {
 
 dependencies {
     implementation "net.neoforged:neoforge:${neo_version}"
-    implementation "curse.maven:jei-238222:9068073"
+    implementation "curse.maven:jei-238222:10458755"
+    implementation "curse.maven:mezzconfig-1689768:10459390"
 }
 
 tasks.withType(ProcessResources).configureEach {

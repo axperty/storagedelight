@@ -2,14 +2,9 @@
 
 ***
 
-### 🛠️ Bug Fixes:
+### ✨ What's New:
 
-- Fixed a bug where initializing the game with Storage Delight and the unofficial Farmer's Delight port for NeoForge 26.3 would freeze the game indefinitely. [#39](https://github.com/axperty/storagedelight/issues/39)
-- Fixed a bug where furniture wouldn't melt in the furnace.
-
-### 🌐 Translations:
-
-- Updated translations for Russian (thanks, [Karbin](https://github.com/mpustovoi)!)
+- Added support for Minecraft 26.4 and 26.4.1.
 
 ***
 
