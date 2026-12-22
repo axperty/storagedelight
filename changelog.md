@@ -2,15 +2,14 @@
 
 ***
 
-### ✨ What's New:
-
-- Added furniture for the new poplar wood set.
-
-![Poplar Wood Furniture](https://i.imgur.com/T1orXVu.png)
-
 ### 🛠️ Bug Fixes:
 
-- Fixed a bug where placing any furniture block in a specific direction would cause the block to display a checkerboard texture.
+- Fixed a bug where initializing the game with Storage Delight and the unofficial Farmer's Delight port for NeoForge 26.3 would freeze the game indefinitely. [#39](https://github.com/axperty/storagedelight/issues/39)
+- Fixed a bug where furniture wouldn't melt in the furnace.
+
+### 🌐 Translations:
+
+- Updated translations for Russian (thanks, [Karbin](https://github.com/mpustovoi)!)
 
 ***
 
