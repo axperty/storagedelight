@@ -5,7 +5,7 @@ plugins {
     id 'net.minecraftforge.gradle' version '[7.0.17,8)'
 }
 
-version = '26.12.22-26.3-forge'
+version = '26.12.22-26.4-forge'
 group = 'com.axperty.storagedelight'
 
 // Mojang ships Java 25 to end users in 26.1+, so your mod should target Java 25.
@@ -47,7 +47,7 @@ repositories {
 }
 
 dependencies {
-    implementation minecraft.dependency('net.minecraftforge:forge:26.3-66.1.13')
+    implementation minecraft.dependency('net.minecraftforge:forge:26.4-67.0.8')
     annotationProcessor 'net.minecraftforge:eventbus-validator:7.0.6'
 }
 

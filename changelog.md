@@ -4,11 +4,7 @@
 
 ### ✨ What's New:
 
-- Added support for Minecraft 26.3.
-
-### 🌐 Translations:
-
-- Updated translations for Russian (thanks, [Karbin](https://github.com/mpustovoi)!)
+- Added support for Minecraft 26.4 and 26.4.1.
 
 ***
 

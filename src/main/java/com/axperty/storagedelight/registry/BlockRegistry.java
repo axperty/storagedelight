@@ -4,7 +4,7 @@ import com.axperty.storagedelight.StorageDelight;
 import com.axperty.storagedelight.block.*;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
@@ -350,11 +350,11 @@ public class BlockRegistry {
 
         // Cherry Furniture
         public static final RegistryObject<Block> CHERRY_DRAWER = BLOCKS.register("cherry_drawer",
-                () -> new DrawerBlock(Block.Properties.ofFullCopy(Blocks.BARREL).sound(SoundType.CHERRY_WOOD)
+                () -> new DrawerBlock(Block.Properties.ofFullCopy(Blocks.BARREL).sound(BlockSoundSets.CHERRY_WOOD)
                         .setId(BLOCKS.key("cherry_drawer"))));
         public static final RegistryObject<Block> CHERRY_DRAWER_WITH_DOOR = BLOCKS.register("cherry_drawer_with_door",
                 () -> new DrawerDoorBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.CHERRY_WOOD).setId(BLOCKS.key("cherry_drawer_with_door"))));
+                        .sound(BlockSoundSets.CHERRY_WOOD).setId(BLOCKS.key("cherry_drawer_with_door"))));
         public static final RegistryObject<Block> CHERRY_DRAWER_WITH_BOOKS = BLOCKS.register("cherry_drawer_with_books",
                 () -> new DrawerBooksBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
                         .setId(BLOCKS.key("cherry_drawer_with_books"))));
@@ -364,44 +364,44 @@ public class BlockRegistry {
         public static final RegistryObject<Block> CHERRY_BOOKSHELF_WITH_DOOR = BLOCKS
                 .register("cherry_bookshelf_with_door",
                         () -> new BookshelfDoorBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                                .sound(SoundType.CHERRY_WOOD)
+                                .sound(BlockSoundSets.CHERRY_WOOD)
                                 .setId(BLOCKS.key("cherry_bookshelf_with_door"))));
         public static final RegistryObject<Block> GLASS_CHERRY_CABINET = BLOCKS.register("glass_cherry_cabinet",
                 () -> new GlassCabinetBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.CHERRY_WOOD).setId(BLOCKS.key("glass_cherry_cabinet"))));
+                        .sound(BlockSoundSets.CHERRY_WOOD).setId(BLOCKS.key("glass_cherry_cabinet"))));
         public static final RegistryObject<Block> CHERRY_CABINET_WITH_GLASS_DOORS = BLOCKS
                 .register("cherry_cabinet_with_glass_doors",
                         () -> new CabinetVariantBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                                .sound(SoundType.CHERRY_WOOD)
+                                .sound(BlockSoundSets.CHERRY_WOOD)
                                 .setId(BLOCKS.key("cherry_cabinet_with_glass_doors"))));
         public static final RegistryObject<Block> CHERRY_SINGLE_DOOR_CABINET = BLOCKS
                 .register("cherry_single_door_cabinet",
                         () -> new CabinetVariantBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                                .sound(SoundType.CHERRY_WOOD)
+                                .sound(BlockSoundSets.CHERRY_WOOD)
                                 .setId(BLOCKS.key("cherry_single_door_cabinet"))));
         public static final RegistryObject<Block> CHERRY_CABINET_WITH_POLISHED_DEEPSLATE_COUNTERTOP = BLOCKS.register("cherry_cabinet_with_polished_deepslate_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.CHERRY_WOOD)
+                        .sound(BlockSoundSets.CHERRY_WOOD)
                         .setId(BLOCKS.key("cherry_cabinet_with_polished_deepslate_countertop"))));
         public static final RegistryObject<Block> CHERRY_CABINET_WITH_POLISHED_ANDESITE_COUNTERTOP = BLOCKS.register("cherry_cabinet_with_polished_andesite_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.CHERRY_WOOD)
+                        .sound(BlockSoundSets.CHERRY_WOOD)
                         .setId(BLOCKS.key("cherry_cabinet_with_polished_andesite_countertop"))));
         public static final RegistryObject<Block> CHERRY_CABINET_WITH_POLISHED_TUFF_COUNTERTOP = BLOCKS.register("cherry_cabinet_with_polished_tuff_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.CHERRY_WOOD)
+                        .sound(BlockSoundSets.CHERRY_WOOD)
                         .setId(BLOCKS.key("cherry_cabinet_with_polished_tuff_countertop"))));
         public static final RegistryObject<Block> CHERRY_CABINET_WITH_POLISHED_BLACKSTONE_COUNTERTOP = BLOCKS.register("cherry_cabinet_with_polished_blackstone_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.CHERRY_WOOD)
+                        .sound(BlockSoundSets.CHERRY_WOOD)
                         .setId(BLOCKS.key("cherry_cabinet_with_polished_blackstone_countertop"))));
         public static final RegistryObject<Block> CHERRY_CABINET_WITH_POLISHED_DIORITE_COUNTERTOP = BLOCKS.register("cherry_cabinet_with_polished_diorite_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.CHERRY_WOOD)
+                        .sound(BlockSoundSets.CHERRY_WOOD)
                         .setId(BLOCKS.key("cherry_cabinet_with_polished_diorite_countertop"))));
         public static final RegistryObject<Block> CHERRY_CABINET_WITH_STONE_BRICKS_COUNTERTOP = BLOCKS.register("cherry_cabinet_with_stone_bricks_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.CHERRY_WOOD)
+                        .sound(BlockSoundSets.CHERRY_WOOD)
                         .setId(BLOCKS.key("cherry_cabinet_with_stone_bricks_countertop"))));
 
         // Pale Oak Furniture
@@ -458,11 +458,11 @@ public class BlockRegistry {
 
         // Bamboo Furniture
         public static final RegistryObject<Block> BAMBOO_DRAWER = BLOCKS.register("bamboo_drawer",
-                () -> new DrawerBlock(Block.Properties.ofFullCopy(Blocks.BARREL).sound(SoundType.BAMBOO_WOOD)
+                () -> new DrawerBlock(Block.Properties.ofFullCopy(Blocks.BARREL).sound(BlockSoundSets.BAMBOO_WOOD)
                         .setId(BLOCKS.key("bamboo_drawer"))));
         public static final RegistryObject<Block> BAMBOO_DRAWER_WITH_DOOR = BLOCKS.register("bamboo_drawer_with_door",
                 () -> new DrawerDoorBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.BAMBOO_WOOD).setId(BLOCKS.key("bamboo_drawer_with_door"))));
+                        .sound(BlockSoundSets.BAMBOO_WOOD).setId(BLOCKS.key("bamboo_drawer_with_door"))));
         public static final RegistryObject<Block> BAMBOO_DRAWER_WITH_BOOKS = BLOCKS.register("bamboo_drawer_with_books",
                 () -> new DrawerBooksBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
                         .setId(BLOCKS.key("bamboo_drawer_with_books"))));
@@ -472,53 +472,53 @@ public class BlockRegistry {
         public static final RegistryObject<Block> BAMBOO_BOOKSHELF_WITH_DOOR = BLOCKS
                 .register("bamboo_bookshelf_with_door",
                         () -> new BookshelfDoorBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                                .sound(SoundType.BAMBOO_WOOD)
+                                .sound(BlockSoundSets.BAMBOO_WOOD)
                                 .setId(BLOCKS.key("bamboo_bookshelf_with_door"))));
         public static final RegistryObject<Block> GLASS_BAMBOO_CABINET = BLOCKS.register("glass_bamboo_cabinet",
                 () -> new GlassCabinetBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.BAMBOO_WOOD).setId(BLOCKS.key("glass_bamboo_cabinet"))));
+                        .sound(BlockSoundSets.BAMBOO_WOOD).setId(BLOCKS.key("glass_bamboo_cabinet"))));
         public static final RegistryObject<Block> BAMBOO_CABINET_WITH_GLASS_DOORS = BLOCKS
                 .register("bamboo_cabinet_with_glass_doors",
                         () -> new CabinetVariantBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                                .sound(SoundType.BAMBOO_WOOD)
+                                .sound(BlockSoundSets.BAMBOO_WOOD)
                                 .setId(BLOCKS.key("bamboo_cabinet_with_glass_doors"))));
         public static final RegistryObject<Block> BAMBOO_SINGLE_DOOR_CABINET = BLOCKS
                 .register("bamboo_single_door_cabinet",
                         () -> new CabinetVariantBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                                .sound(SoundType.BAMBOO_WOOD)
+                                .sound(BlockSoundSets.BAMBOO_WOOD)
                                 .setId(BLOCKS.key("bamboo_single_door_cabinet"))));
         public static final RegistryObject<Block> BAMBOO_CABINET_WITH_POLISHED_DEEPSLATE_COUNTERTOP = BLOCKS.register("bamboo_cabinet_with_polished_deepslate_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.BAMBOO_WOOD)
+                        .sound(BlockSoundSets.BAMBOO_WOOD)
                         .setId(BLOCKS.key("bamboo_cabinet_with_polished_deepslate_countertop"))));
         public static final RegistryObject<Block> BAMBOO_CABINET_WITH_POLISHED_ANDESITE_COUNTERTOP = BLOCKS.register("bamboo_cabinet_with_polished_andesite_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.BAMBOO_WOOD)
+                        .sound(BlockSoundSets.BAMBOO_WOOD)
                         .setId(BLOCKS.key("bamboo_cabinet_with_polished_andesite_countertop"))));
         public static final RegistryObject<Block> BAMBOO_CABINET_WITH_POLISHED_TUFF_COUNTERTOP = BLOCKS.register("bamboo_cabinet_with_polished_tuff_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.BAMBOO_WOOD)
+                        .sound(BlockSoundSets.BAMBOO_WOOD)
                         .setId(BLOCKS.key("bamboo_cabinet_with_polished_tuff_countertop"))));
         public static final RegistryObject<Block> BAMBOO_CABINET_WITH_POLISHED_BLACKSTONE_COUNTERTOP = BLOCKS.register("bamboo_cabinet_with_polished_blackstone_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.BAMBOO_WOOD)
+                        .sound(BlockSoundSets.BAMBOO_WOOD)
                         .setId(BLOCKS.key("bamboo_cabinet_with_polished_blackstone_countertop"))));
         public static final RegistryObject<Block> BAMBOO_CABINET_WITH_POLISHED_DIORITE_COUNTERTOP = BLOCKS.register("bamboo_cabinet_with_polished_diorite_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.BAMBOO_WOOD)
+                        .sound(BlockSoundSets.BAMBOO_WOOD)
                         .setId(BLOCKS.key("bamboo_cabinet_with_polished_diorite_countertop"))));
         public static final RegistryObject<Block> BAMBOO_CABINET_WITH_STONE_BRICKS_COUNTERTOP = BLOCKS.register("bamboo_cabinet_with_stone_bricks_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.BAMBOO_WOOD)
+                        .sound(BlockSoundSets.BAMBOO_WOOD)
                         .setId(BLOCKS.key("bamboo_cabinet_with_stone_bricks_countertop"))));
 
         // Crimson Furniture
         public static final RegistryObject<Block> CRIMSON_DRAWER = BLOCKS.register("crimson_drawer",
-                () -> new DrawerBlock(Block.Properties.ofFullCopy(Blocks.BARREL).sound(SoundType.NETHER_WOOD)
+                () -> new DrawerBlock(Block.Properties.ofFullCopy(Blocks.BARREL).sound(BlockSoundSets.NETHER_WOOD)
                         .setId(BLOCKS.key("crimson_drawer"))));
         public static final RegistryObject<Block> CRIMSON_DRAWER_WITH_DOOR = BLOCKS.register("crimson_drawer_with_door",
                 () -> new DrawerDoorBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.NETHER_WOOD).setId(BLOCKS.key("crimson_drawer_with_door"))));
+                        .sound(BlockSoundSets.NETHER_WOOD).setId(BLOCKS.key("crimson_drawer_with_door"))));
         public static final RegistryObject<Block> CRIMSON_DRAWER_WITH_BOOKS = BLOCKS.register(
                 "crimson_drawer_with_books",
                 () -> new DrawerBooksBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
@@ -529,53 +529,53 @@ public class BlockRegistry {
         public static final RegistryObject<Block> CRIMSON_BOOKSHELF_WITH_DOOR = BLOCKS
                 .register("crimson_bookshelf_with_door",
                         () -> new BookshelfDoorBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                                .sound(SoundType.NETHER_WOOD)
+                                .sound(BlockSoundSets.NETHER_WOOD)
                                 .setId(BLOCKS.key("crimson_bookshelf_with_door"))));
         public static final RegistryObject<Block> GLASS_CRIMSON_CABINET = BLOCKS.register("glass_crimson_cabinet",
                 () -> new GlassCabinetBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.NETHER_WOOD).setId(BLOCKS.key("glass_crimson_cabinet"))));
+                        .sound(BlockSoundSets.NETHER_WOOD).setId(BLOCKS.key("glass_crimson_cabinet"))));
         public static final RegistryObject<Block> CRIMSON_CABINET_WITH_GLASS_DOORS = BLOCKS
                 .register("crimson_cabinet_with_glass_doors",
                         () -> new CabinetVariantBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                                .sound(SoundType.NETHER_WOOD)
+                                .sound(BlockSoundSets.NETHER_WOOD)
                                 .setId(BLOCKS.key("crimson_cabinet_with_glass_doors"))));
         public static final RegistryObject<Block> CRIMSON_SINGLE_DOOR_CABINET = BLOCKS
                 .register("crimson_single_door_cabinet",
                         () -> new CabinetVariantBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                                .sound(SoundType.NETHER_WOOD)
+                                .sound(BlockSoundSets.NETHER_WOOD)
                                 .setId(BLOCKS.key("crimson_single_door_cabinet"))));
         public static final RegistryObject<Block> CRIMSON_CABINET_WITH_POLISHED_DEEPSLATE_COUNTERTOP = BLOCKS.register("crimson_cabinet_with_polished_deepslate_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.NETHER_WOOD)
+                        .sound(BlockSoundSets.NETHER_WOOD)
                         .setId(BLOCKS.key("crimson_cabinet_with_polished_deepslate_countertop"))));
         public static final RegistryObject<Block> CRIMSON_CABINET_WITH_POLISHED_ANDESITE_COUNTERTOP = BLOCKS.register("crimson_cabinet_with_polished_andesite_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.NETHER_WOOD)
+                        .sound(BlockSoundSets.NETHER_WOOD)
                         .setId(BLOCKS.key("crimson_cabinet_with_polished_andesite_countertop"))));
         public static final RegistryObject<Block> CRIMSON_CABINET_WITH_POLISHED_TUFF_COUNTERTOP = BLOCKS.register("crimson_cabinet_with_polished_tuff_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.NETHER_WOOD)
+                        .sound(BlockSoundSets.NETHER_WOOD)
                         .setId(BLOCKS.key("crimson_cabinet_with_polished_tuff_countertop"))));
         public static final RegistryObject<Block> CRIMSON_CABINET_WITH_POLISHED_BLACKSTONE_COUNTERTOP = BLOCKS.register("crimson_cabinet_with_polished_blackstone_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.NETHER_WOOD)
+                        .sound(BlockSoundSets.NETHER_WOOD)
                         .setId(BLOCKS.key("crimson_cabinet_with_polished_blackstone_countertop"))));
         public static final RegistryObject<Block> CRIMSON_CABINET_WITH_POLISHED_DIORITE_COUNTERTOP = BLOCKS.register("crimson_cabinet_with_polished_diorite_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.NETHER_WOOD)
+                        .sound(BlockSoundSets.NETHER_WOOD)
                         .setId(BLOCKS.key("crimson_cabinet_with_polished_diorite_countertop"))));
         public static final RegistryObject<Block> CRIMSON_CABINET_WITH_STONE_BRICKS_COUNTERTOP = BLOCKS.register("crimson_cabinet_with_stone_bricks_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.NETHER_WOOD)
+                        .sound(BlockSoundSets.NETHER_WOOD)
                         .setId(BLOCKS.key("crimson_cabinet_with_stone_bricks_countertop"))));
 
         // Warped Furniture
         public static final RegistryObject<Block> WARPED_DRAWER = BLOCKS.register("warped_drawer",
-                () -> new DrawerBlock(Block.Properties.ofFullCopy(Blocks.BARREL).sound(SoundType.NETHER_WOOD)
+                () -> new DrawerBlock(Block.Properties.ofFullCopy(Blocks.BARREL).sound(BlockSoundSets.NETHER_WOOD)
                         .setId(BLOCKS.key("warped_drawer"))));
         public static final RegistryObject<Block> WARPED_DRAWER_WITH_DOOR = BLOCKS.register("warped_drawer_with_door",
                 () -> new DrawerDoorBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.NETHER_WOOD).setId(BLOCKS.key("warped_drawer_with_door"))));
+                        .sound(BlockSoundSets.NETHER_WOOD).setId(BLOCKS.key("warped_drawer_with_door"))));
         public static final RegistryObject<Block> WARPED_DRAWER_WITH_BOOKS = BLOCKS.register("warped_drawer_with_books",
                 () -> new DrawerBooksBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
                         .setId(BLOCKS.key("warped_drawer_with_books"))));
@@ -585,44 +585,44 @@ public class BlockRegistry {
         public static final RegistryObject<Block> WARPED_BOOKSHELF_WITH_DOOR = BLOCKS
                 .register("warped_bookshelf_with_door",
                         () -> new BookshelfDoorBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                                .sound(SoundType.NETHER_WOOD)
+                                .sound(BlockSoundSets.NETHER_WOOD)
                                 .setId(BLOCKS.key("warped_bookshelf_with_door"))));
         public static final RegistryObject<Block> GLASS_WARPED_CABINET = BLOCKS.register("glass_warped_cabinet",
                 () -> new GlassCabinetBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.NETHER_WOOD).setId(BLOCKS.key("glass_warped_cabinet"))));
+                        .sound(BlockSoundSets.NETHER_WOOD).setId(BLOCKS.key("glass_warped_cabinet"))));
         public static final RegistryObject<Block> WARPED_CABINET_WITH_GLASS_DOORS = BLOCKS
                 .register("warped_cabinet_with_glass_doors",
                         () -> new CabinetVariantBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                                .sound(SoundType.NETHER_WOOD)
+                                .sound(BlockSoundSets.NETHER_WOOD)
                                 .setId(BLOCKS.key("warped_cabinet_with_glass_doors"))));
         public static final RegistryObject<Block> WARPED_SINGLE_DOOR_CABINET = BLOCKS
                 .register("warped_single_door_cabinet",
                         () -> new CabinetVariantBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                                .sound(SoundType.NETHER_WOOD)
+                                .sound(BlockSoundSets.NETHER_WOOD)
                                 .setId(BLOCKS.key("warped_single_door_cabinet"))));
         public static final RegistryObject<Block> WARPED_CABINET_WITH_POLISHED_DEEPSLATE_COUNTERTOP = BLOCKS.register("warped_cabinet_with_polished_deepslate_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.NETHER_WOOD)
+                        .sound(BlockSoundSets.NETHER_WOOD)
                         .setId(BLOCKS.key("warped_cabinet_with_polished_deepslate_countertop"))));
         public static final RegistryObject<Block> WARPED_CABINET_WITH_POLISHED_ANDESITE_COUNTERTOP = BLOCKS.register("warped_cabinet_with_polished_andesite_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.NETHER_WOOD)
+                        .sound(BlockSoundSets.NETHER_WOOD)
                         .setId(BLOCKS.key("warped_cabinet_with_polished_andesite_countertop"))));
         public static final RegistryObject<Block> WARPED_CABINET_WITH_POLISHED_TUFF_COUNTERTOP = BLOCKS.register("warped_cabinet_with_polished_tuff_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.NETHER_WOOD)
+                        .sound(BlockSoundSets.NETHER_WOOD)
                         .setId(BLOCKS.key("warped_cabinet_with_polished_tuff_countertop"))));
         public static final RegistryObject<Block> WARPED_CABINET_WITH_POLISHED_BLACKSTONE_COUNTERTOP = BLOCKS.register("warped_cabinet_with_polished_blackstone_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.NETHER_WOOD)
+                        .sound(BlockSoundSets.NETHER_WOOD)
                         .setId(BLOCKS.key("warped_cabinet_with_polished_blackstone_countertop"))));
         public static final RegistryObject<Block> WARPED_CABINET_WITH_POLISHED_DIORITE_COUNTERTOP = BLOCKS.register("warped_cabinet_with_polished_diorite_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.NETHER_WOOD)
+                        .sound(BlockSoundSets.NETHER_WOOD)
                         .setId(BLOCKS.key("warped_cabinet_with_polished_diorite_countertop"))));
         public static final RegistryObject<Block> WARPED_CABINET_WITH_STONE_BRICKS_COUNTERTOP = BLOCKS.register("warped_cabinet_with_stone_bricks_countertop",
                 () -> new CabinetCountertopBlock(Block.Properties.ofFullCopy(Blocks.BARREL)
-                        .sound(SoundType.NETHER_WOOD)
+                        .sound(BlockSoundSets.NETHER_WOOD)
                         .setId(BLOCKS.key("warped_cabinet_with_stone_bricks_countertop"))));
 
 }
