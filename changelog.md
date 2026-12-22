@@ -4,9 +4,11 @@
 
 ### ✨ What's New:
 
-- Added furniture for the new poplar wood set.
+- Added support for Minecraft 26.4 and 26.4.1.
 
-![Poplar Wood Furniture](https://i.imgur.com/T1orXVu.png)
+### 🌐 Translations:
+
+- Updated translations for Russian (thanks, [Karbin](https://github.com/mpustovoi)!)
 
 ***
 

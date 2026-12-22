@@ -20,7 +20,8 @@ dependencies {
 	minecraft "com.mojang:minecraft:${project.minecraft_version}"
 	implementation "net.fabricmc:fabric-loader:${project.loader_version}"
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
-	implementation "curse.maven:jei-238222:9068072"
+	implementation "curse.maven:jei-238222:10467780"
+	implementation "curse.maven:mezzconfig-1689768:10459389"
 }
 
 def expandProps = [
